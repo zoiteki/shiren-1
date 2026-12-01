@@ -1104,6 +1104,8 @@ Speed:
   </tr>
 </table>
 
+#### Ghost Musha
+
 ![Ghost Musha](../images/monsters/ghost_musha.png)
 
 <table class="monsterPageTable">
@@ -1184,9 +1186,9 @@ Speed:
 
 ### Mamul
 
-![Mamul](../images/monsters/mamel_1.png)
-![Subterranean Mamul](../images/monsters/mamel_2.png)
-![Cave Mamul](../images/monsters/mamel_3.png)
+![Mamul](../images/monsters/mamul_1.png)
+![Subterranean Mamul](../images/monsters/mamul_2.png)
+![Cave Mamul](../images/monsters/mamul_3.png)
 
 <table class="monsterPageTable">
   <tr>

@@ -13,11 +13,11 @@ with. You should play it!
 ## Overview
 
 This is a wiki for "Mystery Dungeon 2: Shiren the Wanderer" (不思議のダンジョン２　風来のシレン |
-Fushigi no Dungeon 2: Fūrai no Shiren) for the Super Famicom, maintained by Zoiteki.
+Fushigi no Dungeon 2: Fūrai no Shiren) for the Super Famicom, maintained by [Zoiteki](https://bsky.app/profile/zoiteki.bsky.social).
 
 While never released officially outside of Japan, there is a [English Translation patch created by
 Aeon Genesis](https://www.romhacking.net/translations/483/). The terminology used in this wiki will
-prefer to use the names and terms used in the patch, even though they are "unofficial".
+prefer to use the names and terms used in the patch, which may differ from future entries in the franchise.
 
 It should be noted there are significant changes between the SFC version of Shiren the Wanderer and
 the DS/Mobile versions. The changes are so drastic, it's more of rebalancing, with additional

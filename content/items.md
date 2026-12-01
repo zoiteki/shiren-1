@@ -25,4 +25,3 @@ Fei: Fei's Final Problem
 🔵: Not available in Stores. Picked up off the floor, or dropped from monsters  
 ⭐: Starting Item  
 ❌: Not available  
-

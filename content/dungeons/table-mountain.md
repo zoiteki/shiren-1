@@ -15,7 +15,6 @@ metaDescription: "Table Mountain (Kobami Valley) Dungeon Guide for Shiren 1"
 
 Table Mountain, also known as Kobami Valley (こばみ谷) is the main dungeon of Shiren the Wanderer.
 
-
 <table class="dungeonOverview">
   <tr>
     <th>Entrance</th>
@@ -64,7 +63,50 @@ Table Mountain, also known as Kobami Valley (こばみ谷) is the main dungeon o
 
 ## Strategy
 
+Basic idea of what you want to accomplish in each section of the game. Nothing assumes utilizing Warehouses
+to carry items between runs.
+
 ### Early Stage (1~7F)
+
+- Pick up everything. You have the inventory space for it
+- Gamara drops ~1k Gitan if you kill it before it steals, if you wish to purchase items
+- If you want to earn a big chunk of exp, between Floor 5-7, you can kill [Kimen Musha](../system/monsters#kimen-musha)
+  to level up other enemies to get a lot of EXP. This can be dangerous but will give you a jump start
+  in levels.
+  - [Gamara](../system/monsters#gamara) -> Gamagucchi -> Gamagon (50 HP, 800 EXP). If you have no Gitan
+    in your wallet or have a Todo Shield they cannot steal and run, making them an easy kill to setup.
+  - [Haboon](../system/monsters#haboon) -> Mamoon -> Nishikeen (70 HP, 700 EXP). Dragon Grass, Blank
+    Scroll (Haven), or 700+ Gitan throw
+  - [Minion of Death](../system/monsters#minion-of-death) -> Minion of Hell -> Death (65 HP, 950 EXP).
+    Dragon Grass, Otogiri-so throw, 650+ Gitan throw
+
+### Mid-Game (8~14F)
+
+- If you've completed enough of the Gaibara quest line. You can purchase Holding and Synthesis pots
+  from the shop in Summit Town.
+- Flame Priests can be very strong in this stage. If you got EXP from farming earlier floors, you can
+  probably fight them head on. Otherwise use staff charges to give you an edge. Skeleton Mage Staff
+  is farmable from Skeleton Mages and is great for handling them.
+- Old Man Tanks can be a problem if they level up. They can also cause Flame Priests to split with their
+  explosions
+- Peetan, Theftodo, Gamagucchi are rare spawns but have guaranteed drops (Rice Ball, Item, Gitan)
+
+### Mid-Game 2 (15~25F)
+
+- You should probably skip Waterfall Marsh. Ignore the items and find the exit ASAP
+- Floors 17-19 are identical. Minotaurs and Master Chickens give a lot of experience. Recommended to
+  stick around here for longer than usual to get extra EXP. Fleeing Peetan and Green Todo also spawn
+  so you likely will get extra items and Large Rice Balls. Powerup Scrolls last for the whole floor,
+  if you plan to stick around, now is the time to use some.
+
+### Late Game (26~30F)
+
+- Mugen Valley is dangerous. You'll need a way to death with Skeleton Archmage and Death. Skeleton
+Archmage is always a good target for Genocide (Blank) scroll, unless you have an Echo Shield. Death
+are scary but manageable if you have some good equipment
+- If you have multiple Scroll of Light & Vision Herb, they will make the last few floors much less stressful
+- Don't be afraid to use your resources, just have *something* for Floor 30
+  - Unless you have extremely powered up equipment, you cannot "straight up" fight the Mashoku Bug
 
 ## Floor Guide
 
@@ -120,8 +162,6 @@ an unequipped item in Shiren's inventory into a Big Rice ball.
 ### Tenma Pass (5-6F)
 
 ![Floor 5](../images/screenshots/f5.png)
-
-
 
 #### New Enemy types
 
@@ -293,8 +333,7 @@ The stuff in here **hurts,** but you will be rewarded with a lot of EXP. Often, 
 around Floors 17-19 until the wind blows, or as long as I have the food for it.
 
 However, Minotaur and Master Chicken hurts a lot when you first get here, especially if you have a
-bad shield (e.g. Minotaur can crit for ~80 damage if you're running
-around with a Leather Shield).
+bad shield (e.g. Minotaur can crit for ~80 damage if you're running around with a Leather Shield).
 
 You can also farm Fleeing Peetan, which always drop a Large Rice Ball, and Green Todo, which always
 drop an item.
@@ -396,7 +435,7 @@ teleport to be in front of Shiren always. Extremely dangerous if you are lacking
 
 ![Chrome Armor](../images/monsters/armor_2.png) **Chrome Armor** can disarm Shiren of his equipped
 weapon or shield, sending it flying behind him about 10 tiles. If an enemy is behind Shiren, this
-can cause the equipmentto hit the enemy, which destroys the item.
+can cause the equipment to hit the enemy, which destroys the item.
 
 ![Pumkorepkin](../images/monsters/pumkorepkin_2.png) **Pumkorepkin** is the same as the earlier
 Pumkorepkin, but a level 2.

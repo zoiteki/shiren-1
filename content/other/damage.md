@@ -53,4 +53,4 @@ $m=cwP$
 Let c, w, and P = 1  
 If crit: $c=2$  
 If weakness: $w=2$  
-If Powerup Scroll $P={3\above{}2}n$ where n is the number of Powerup scrolls used
+If Powerup Scroll $P=1+{1\above{}2}n$ where n is the number of Powerup scrolls used
